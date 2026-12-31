@@ -422,7 +422,6 @@ int wrapCreateFrame(int argc, char **argv){
 		return 3;
 	}
 	
-<<<<<<< HEAD
 	/* Lenght conversion. 
 	 * String to unsigned long (strtoul) converts every cifre to its numerical value.
 	 * This is iterated till a non-cifre is reached. 
@@ -448,9 +447,9 @@ int wrapCreateFrame(int argc, char **argv){
 	 *
 	 * Asking for &end == '\0' means "strtoul ended correctly? It converted the full string?" 
 	 */
-=======
+	 
 	/* Lenght conversion. */
->>>>>>> 24d415eb59bb04811336ba1da27fccd8294460ba
+	
 	unsigned long int len = strtoul(argv[3], &end, 0);
 	if(*end != '\0'){
 		fprintf(stderr, "Error: frame lenght not a number.\n");
